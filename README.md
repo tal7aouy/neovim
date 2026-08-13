@@ -244,4 +244,4 @@ npm install -g neovim
 - `--uninstall` prompts for confirmation and only removes user data — it never
   touches the Neovim binary or Homebrew packages.
 - All installs are idempotent: `brew list`, `npm list -g`, and
-  `python importlib.find_spec` are checked before installing.
+  `python importlib.util.find_spec` are checked before installing.
